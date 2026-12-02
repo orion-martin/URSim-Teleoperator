@@ -33,7 +33,7 @@ def initialize(video_name, run_live=False):
     global frame
     
     # create window
-    cv2.namedWindow("Teleoperator")
+    # cv2.namedWindow("Teleoperator")
     # get the video path for our video
     video_path = "Videos/" + video_name + ".mp4"
     if (run_live):
@@ -138,7 +138,7 @@ def end():
     frame_process_thread.join()
 
     # close window and release webcam VideoCapture device
-    cv2.destroyWindow("Teleoperator")
+    # cv2.destroyWindow("Teleoperator")
     videoCapture.release()
 
 

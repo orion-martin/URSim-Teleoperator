@@ -103,10 +103,10 @@ try:
                 else:
                     print("empty landmarks")
             
-            cv2.imshow("Teleoperator", frame)
-            programOk = opencv_handler.finish_frame()
-            if (not programOk):
-                break
+            # cv2.imshow("Teleoperator", frame)
+            # programOk = opencv_handler.finish_frame()
+            # if (not programOk):
+                # break
 
             if is_first_run:
                 landmark_gatherer.landmark_written.wait()
