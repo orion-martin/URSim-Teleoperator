@@ -1,0 +1,22 @@
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter NOTHING --settings 1
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.01
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 5
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter ONE_EURO --settings 2.5 0.25 1
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter LA_VIOLA --settings 0.01
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.00021
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 13
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter ONE_EURO --settings 1.5 0.15 1
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter LA_VIOLA --settings 0.68
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.0003
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 20
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter ONE_EURO --settings 0.5 0.05 1
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter LA_VIOLA --settings 0.38
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.00076
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 7
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter ONE_EURO --settings 1 25.1 1
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter LA_VIOLA --settings 2.95
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.00015
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 11
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter ONE_EURO --settings 3 0.3 1
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter LA_VIOLA --settings 0.014
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter NOTHING --settings 1
