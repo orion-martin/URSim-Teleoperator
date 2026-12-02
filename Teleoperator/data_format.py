@@ -278,9 +278,9 @@ def data_finalize(verbose_logging, filter_type, video_path, filter_configuration
     date = datetime.now()
     data_post_filter_measurements_save("pre_filter_position", "post_filter_position", verbose_logging, date, filter_type, video_path, filter_configuration_as_string, filter_settings_as_string)
     data_TCP_measurements_save("pre_filter_position", "robot_tcp_position", verbose_logging, date, filter_type, video_path, filter_configuration_as_string, filter_settings_as_string)
-    if (verbose_logging):
-        data_save("timestamps", date)
-        data_save("settings", date)
-        data_save("pre_filter_position", date)
-        data_save("post_filter_position", date)
-        data_save("robot_tcp_position", date)
+    # if (verbose_logging):
+    data_save("timestamps", date)
+    data_save("settings", date)
+    data_save("pre_filter_position", date)
+    data_save("post_filter_position", date)
+    data_save("robot_tcp_position", date)
