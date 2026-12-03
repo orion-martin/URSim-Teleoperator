@@ -206,7 +206,6 @@ def data_post_filter_measurements_save(data_prefiltered_name, data_postfilter_na
         data_saver.data_save_singular("post_filter_jitter", data_noise, format, header, date)
         data_saver.data_save_singular("post_filter_lag", data_lag, format, header, date)
 
-        data_saver.data_save_singular("prefilter_position_noiseless", data_prefiltered_noiseless, format, header, date)
         data_saver.data_save_singular("post_filter_position_noiseless", data_TCP_noiseless, format, header, date)
 
         data_saver.data_save_singular("post_filter_RMSE_jitter", RMSE_jitter_final, ['%.16f', '%.16f', '%.16f', '%.16f'], "x, y, z, total", date)
@@ -253,8 +252,8 @@ def data_TCP_measurements_save(data_prefiltered_name, data_TCP_name, log_interme
         data_saver.data_save_singular("prefilter_position_noiseless", data_prefiltered_noiseless, format, header, date)
         data_saver.data_save_singular("TCP_position_noiseless", data_TCP_noiseless, format, header, date)
 
-        data_saver.data_save_singular("RMSE_jitter", RMSE_jitter_final, ['%.16f', '%.16f', '%.16f', '%.16f'], "x, y, z, total", date)
-        data_saver.data_save_singular("average_lag", average_lag_final, ['%.16f', '%.16f', '%.16f', '%.16f'], "x, y, z, total", date)
+        data_saver.data_save_singular("TCP_RMSE_jitter", RMSE_jitter_final, ['%.16f', '%.16f', '%.16f', '%.16f'], "x, y, z, total", date)
+        data_saver.data_save_singular("TCP_average_lag", average_lag_final, ['%.16f', '%.16f', '%.16f', '%.16f'], "x, y, z, total", date)
 
     final_measurements = [[RMSE_jitter_final[0][3], average_lag_final[0][3], str(filter_configuration_as_string)]]
 
@@ -276,8 +275,8 @@ def data_save(name, date):
 def data_finalize(verbose_logging, filter_type, video_path, filter_configuration_as_string, filter_settings_as_string):
     
     date = datetime.now()
-    data_post_filter_measurements_save("pre_filter_position", "post_filter_position", verbose_logging, date, filter_type, video_path, filter_configuration_as_string, filter_settings_as_string)
-    data_TCP_measurements_save("pre_filter_position", "robot_tcp_position", verbose_logging, date, filter_type, video_path, filter_configuration_as_string, filter_settings_as_string)
+    data_post_filter_measurements_save("pre_filter_position", "post_filter_position", True, date, filter_type, video_path, filter_configuration_as_string, filter_settings_as_string)
+    data_TCP_measurements_save("pre_filter_position", "robot_tcp_position", True, date, filter_type, video_path, filter_configuration_as_string, filter_settings_as_string)
     # if (verbose_logging):
     data_save("timestamps", date)
     data_save("settings", date)
