@@ -1,0 +1,80 @@
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter NOTHING --settings 1
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 24
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 22
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000023
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 28
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 27
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.0000075
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 30
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 26
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.00001
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 25
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 21
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000013
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 23
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 29
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000017
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter NOTHING --settings 1
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 24
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 22
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000023
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 28
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 27
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.0000075
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 30
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 26
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.00001
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 25
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 21
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000013
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 23
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 29
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000017
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter NOTHING --settings 1
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 24
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 22
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000023
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 28
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 27
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.0000075
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 30
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 26
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.00001
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 25
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 21
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000013
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 23
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 29
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000017
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter NOTHING --settings 1
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 24
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 22
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000023
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 28
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 27
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.0000075
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 30
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 26
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.00001
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 25
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 21
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000013
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 23
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 29
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000017
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter NOTHING --settings 1
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 24
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 22
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000023
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 28
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 27
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.0000075
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 30
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 26
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.00001
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 25
+--video_path move_slow_waveleftright --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 21
+--video_path move_slow_updown_1 --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000013
+--video_path move_slow_leftright_2 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 23
+--video_path move_slow_leftright_3 --x_offset 0.2 --z_offset 0.3 --filter MOVING_AVERAGE --settings 29
+--video_path move_slow_circular --x_offset 0.2 --z_offset 0.3 --filter KALMAN --settings 0.00000473763 0.000017
