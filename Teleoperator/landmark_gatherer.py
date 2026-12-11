@@ -10,6 +10,8 @@ landmark_lock = threading.Lock()
 landmark_written = threading.Event()
 landmark_written.clear()
 
+prev_wrist = None
+
 frame_lookup_table = {}
 
 def on_result(result, output_image, timestamp_ms):
@@ -25,12 +27,14 @@ options = vision.PoseLandmarkerOptions(base_options=base_options, running_mode =
 # wrist ID in mediapipe is 16
 WRIST_ID = 16
 
-VIS_THRESHOLD = 0.1
+VIS_THRESHOLD = 0.6
 
 def wrist_position_get(world_landmarks):
+    global prev_wrist
     wrist = world_landmarks[0][WRIST_ID]
     if wrist.visibility < VIS_THRESHOLD:
-        raise Exception(f"NOT ENOUGH VISIBLITY ON HAND! PLEASE SELECT DIFFERENT VIDEO")
+        return [prev_wrist.x, prev_wrist.y, prev_wrist.z]
+    prev_wrist = wrist
     return [wrist.x, wrist.y, wrist.z]
 
 def landmark_async_process_from_frame(landmarker, frame, timestamp, frame_ind):

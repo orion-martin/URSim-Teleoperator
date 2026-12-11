@@ -7,7 +7,7 @@ videoCapture = None
 
 # if this is true, the frame processor will fully process every single frame in the video, storing them to frame_queue, before any frames are pushed.
 # if this is false, frames will be processed at the same time as they are pushed (note that a single frame is always processed first so that there is a frame to be pushed)
-PROCESS_FRAMES_FIRST = True
+PROCESS_FRAMES_FIRST = False
 
 force_stop = threading.Event()
 
@@ -33,7 +33,7 @@ def initialize(video_name, run_live=False):
     global frame
     
     # create window
-    # cv2.namedWindow("Teleoperator")
+    cv2.namedWindow("Teleoperator", cv2.WINDOW_NORMAL)
     # get the video path for our video
     video_path = "Videos/" + video_name + ".mp4"
     if (run_live):
@@ -138,7 +138,7 @@ def end():
     frame_process_thread.join()
 
     # close window and release webcam VideoCapture device
-    # cv2.destroyWindow("Teleoperator")
+    cv2.destroyWindow("Teleoperator")
     videoCapture.release()
 
 

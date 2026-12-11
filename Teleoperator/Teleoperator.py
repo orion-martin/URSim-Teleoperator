@@ -18,8 +18,8 @@ parser.add_argument("--video_path", default="move_slow_leftright_4")
 parser.add_argument("--x_offset", type=float, default=0.2)
 parser.add_argument("--y_offset", type=float, default=0.0)
 parser.add_argument("--z_offset", type=float, default=0.2) # Z defaults to having an offset of 0.2m (200mm), this is so safety limits aren't exceeded by videos recorded with hands at hip level
-parser.add_argument("--filter", default="NOTHING")
-parser.add_argument("--settings", nargs="+", type=float, default=[1.0])
+parser.add_argument("--filter", default="ONE_EURO")
+parser.add_argument("--settings", nargs="+", type=float, default=[0.5, 0.05, 1.0])
 parser.add_argument("--verbose_logging", type=bool, default=False)
 
 args = parser.parse_args()
@@ -28,7 +28,7 @@ try:
     with landmark_gatherer.vision.PoseLandmarker.create_from_options(landmark_gatherer.options) as landmarker:
         
         
-        opencv_handler.initialize(args.video_path)
+        opencv_handler.initialize(args.video_path, run_live=True)
 
         is_first_run = True
 
@@ -103,10 +103,10 @@ try:
                 else:
                     print("empty landmarks")
             
-            # cv2.imshow("Teleoperator", frame)
-            # programOk = opencv_handler.finish_frame()
-            # if (not programOk):
-                # break
+            cv2.imshow("Teleoperator", frame)
+            programOk = opencv_handler.finish_frame()
+            if (not programOk):
+                break
 
             if is_first_run:
                 landmark_gatherer.landmark_written.wait()

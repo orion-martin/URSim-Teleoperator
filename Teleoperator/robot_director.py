@@ -58,9 +58,9 @@ def update_arm(robot_ip, stop_event:threading.Event):
                 data_ind_threaded = data_ind
                 frame_of_update_threaded = frame_of_update
 
-            if (enable_safety_limits.is_set() and tcp_pose[2] < 0.225):
-                print("TARGET EXCEEDED SAFETY LIMITS! Z TOO LOW!")
-                break
+            # if (enable_safety_limits.is_set() and tcp_pose[2] < 0.225):
+                # print("TARGET EXCEEDED SAFETY LIMITS! Z TOO LOW!")
+                # break
             
             if (data_ind_threaded != data_ind_last):
                 data_tracker.data_element_add("timestamps", data_ind_threaded, "t_published", (time.perf_counter_ns() // 1000000) - t0)
@@ -82,9 +82,9 @@ def update_arm(robot_ip, stop_event:threading.Event):
                 re_defined_y = -robot_tcp[2]  # our Y = robot -Z
                 re_defined_z = -robot_tcp[0]  # our Z = robot -X
                 
-                if (enable_safety_limits.is_set() and robot_tcp[2] < 0.225):
-                    print("ROBOT EXCEEDED SAFETY LIMITS! Z TOO LOW!")
-                    break
+                # if (enable_safety_limits.is_set() and robot_tcp[2] < 0.225):
+                    # print("ROBOT EXCEEDED SAFETY LIMITS! Z TOO LOW!")
+                    # break
 
                 data_tracker.data_quick_write("robot_tcp_position", ['x', 'y', 'z', 't_write'], [re_defined_x, re_defined_y, re_defined_z, frame_of_update_threaded])
 
