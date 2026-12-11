@@ -32,6 +32,9 @@ VIS_THRESHOLD = 0.6
 def wrist_position_get(world_landmarks):
     global prev_wrist
     wrist = world_landmarks[0][WRIST_ID]
+    if (prev_wrist == None):
+        prev_wrist = wrist
+    
     if wrist.visibility < VIS_THRESHOLD:
         return [prev_wrist.x, prev_wrist.y, prev_wrist.z]
     prev_wrist = wrist
