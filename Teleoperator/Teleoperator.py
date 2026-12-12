@@ -73,7 +73,7 @@ try:
 
             if (landmark_gatherer.landmark_written.is_set()):
                 landmarks, timestamp, screen_landmarks = landmark_gatherer.landmarks_get_with_timestamp()
-                frame_ind_for_landmark = landmark_gatherer.frame_lookup_table[timestamp] # this is the frame from the video stream that was used to produce "landmarks", "timestamp", and "screen_landmarks". So this is the frame that should be referred to when talking about "this frame", rather than opencv_handler.frame_counter, as that is just the last frame processed, not the frame used for the variables
+                # frame_ind_for_landmark = landmark_gatherer.frame_lookup_table[timestamp] # this is the frame from the video stream that was used to produce "landmarks", "timestamp", and "screen_landmarks". So this is the frame that should be referred to when talking about "this frame", rather than opencv_handler.frame_counter, as that is just the last frame processed, not the frame used for the variables
 
                 if landmarks:
 
@@ -99,7 +99,7 @@ try:
 
                         data_tracker.data_element_add("timestamps", data_ind, "t_processed", (time.perf_counter_ns() // 1000000) - t0)
 
-                        robot_director.update_target(position_mapped, data_ind, frame_ind_for_landmark)
+                        robot_director.update_target(position_mapped, data_ind, 0)
                 else:
                     print("empty landmarks")
             
