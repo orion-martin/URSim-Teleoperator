@@ -7,4 +7,5 @@ __pycache__/
 *.task
 Videos/
 Data/
+InputData/
 Measurement Results/
